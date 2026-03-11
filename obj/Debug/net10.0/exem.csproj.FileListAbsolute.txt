@@ -1,0 +1,14 @@
+C:\Users\Muhammad\Desktop\exem\exem\bin\Debug\net10.0\exem.exe
+C:\Users\Muhammad\Desktop\exem\exem\bin\Debug\net10.0\exem.deps.json
+C:\Users\Muhammad\Desktop\exem\exem\bin\Debug\net10.0\exem.runtimeconfig.json
+C:\Users\Muhammad\Desktop\exem\exem\bin\Debug\net10.0\exem.dll
+C:\Users\Muhammad\Desktop\exem\exem\bin\Debug\net10.0\exem.pdb
+C:\Users\Muhammad\Desktop\exem\exem\obj\Debug\net10.0\exem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Muhammad\Desktop\exem\exem\obj\Debug\net10.0\exem.AssemblyInfoInputs.cache
+C:\Users\Muhammad\Desktop\exem\exem\obj\Debug\net10.0\exem.AssemblyInfo.cs
+C:\Users\Muhammad\Desktop\exem\exem\obj\Debug\net10.0\exem.csproj.CoreCompileInputs.cache
+C:\Users\Muhammad\Desktop\exem\exem\obj\Debug\net10.0\exem.dll
+C:\Users\Muhammad\Desktop\exem\exem\obj\Debug\net10.0\refint\exem.dll
+C:\Users\Muhammad\Desktop\exem\exem\obj\Debug\net10.0\exem.pdb
+C:\Users\Muhammad\Desktop\exem\exem\obj\Debug\net10.0\exem.genruntimeconfig.cache
+C:\Users\Muhammad\Desktop\exem\exem\obj\Debug\net10.0\ref\exem.dll
